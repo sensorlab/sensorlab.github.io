@@ -3,7 +3,7 @@ title: For undergraduate and master students
 publishDate: 2022-01-01
 # closingDate: 2030-01-01
 salary: 9.1€/h gross
-employmentType: student work
+employmentType: student work (through "študentska napotnica")
 contractType: part-time
 position: research assistant
 location: Ljubljana (on-site)
